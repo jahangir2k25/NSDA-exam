@@ -1,0 +1,13 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.banner {
+    background-image: url(../src/images/image.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: full;
+    height: 100vh;
+}
